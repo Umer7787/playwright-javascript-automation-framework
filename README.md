@@ -16,4 +16,5 @@
 | ✅ Task-10 | Completed | [View](docs/Task_10_Verify_Image/README.md) |
 | ✅ Task-11 | Completed | [View](docs/Task_11_Handle_JavaScript_Alert/README.md) |
 | ✅ Task-12 | Completed | [View](docs/Task_12_Handle_Confirmation_Alert/README.md) |
-| ⏳ Task-13 | In Progress | Coming Soon |
+| ✅ Task-13 | Completed | [View](docs/Task_13_Handle_Prompt_Alert/README.md) |
+| ⏳ Task-14 | In Progress | Coming Soon |
